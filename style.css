@@ -1,0 +1,138 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #011222;
+    font-family: 'Inter', sans-serif;
+}
+
+.section-title{
+    margin-top: 20px;
+    color: chocolate;
+}
+
+.carousel {
+    width: 900px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 8px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.image-wrapper {
+    flex: 0 0 calc(50%);
+    background-color: #021a33;
+    text-align: center;
+    margin: 0 5px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 50px 0;
+    border-radius: 12px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.image-wrapper:hover{
+    transform: translateY(-15px);
+}
+
+.image-list {
+    list-style: none;
+    text-decoration: none;
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+}
+
+img {
+    height: 100px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.image-title {
+    color: chocolate;
+    padding: 8px 16px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    margin-top: 10px;
+}
+
+.image-description {
+    padding: 0 16px;
+    font-size: 0.95rem;
+    color: #dddddd;
+    line-height: 1.4;
+    margin-top: 15px;
+}
+
+svg {
+    border-radius: 50%;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+svg:hover {
+    color: chocolate;
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.previous,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    color: white;
+    font-size: 2rem;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.previous {
+    left: 250px;
+}
+
+.next {
+    right: 250px;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 8px;
+}
+
+.carousel-dots button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background-color: #dddddd;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.carousel-dots button.active {
+    background-color: chocolate;
+}
